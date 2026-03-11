@@ -1,5 +1,5 @@
 {
-  "name": "convo-content-buddy-quebec53",
+  "name": "convo-content-buddy-quebec53-devcontainer",
   "image": "ghcr.io/intel-agency/convo-content-buddy-quebec53/devcontainer:main-latest",
   "containerEnv": {
     "DOTNET_ROOT": "/usr/share/dotnet"
